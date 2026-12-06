@@ -1,0 +1,36 @@
+{
+  "scope": "Post-hoc analysis of saved stage 1 and stage 2 runs; no new simulations",
+  "oracle": 0.476,
+  "audit_tasks": 150,
+  "source_runs": {
+    "stage1": 500,
+    "stage2": 5000
+  },
+  "unreliable_rule": {
+    "rmse_at_least": 0.1,
+    "undefined_fraction_at_least": 0.05
+  },
+  "large_error_rule": {
+    "absolute_error_at_least": 0.1,
+    "scope": "defined runs only; descriptive, added at stage 3"
+  },
+  "variance_ddof": 0,
+  "sample_size_comparison": {
+    "epsilon": 0.02,
+    "events_per_user_before": 20,
+    "events_per_user_after": 500,
+    "rmse_before": 0.13494744356536242,
+    "rmse_after": 0.02753718465283451,
+    "log_size_multiplier": 25.0,
+    "rmse_reduction_factor": 4.9005533886875305
+  },
+  "ess_guard": {
+    "implemented": false,
+    "status": "proposal requiring independent calibration"
+  },
+  "examples": {
+    "largest_errors_per_condition": 3,
+    "undefined_examples_per_condition": 1,
+    "selection": "post-hoc illustration"
+  }
+}

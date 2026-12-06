@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "checks": [
+    "data_sha256_and_oracle",
+    "audit_tasks_match_source_data",
+    "configured_conditions_and_repetition_ids",
+    "undefined_and_ess_invariants",
+    "stage1_saved_metrics_and_bootstrap_intervals",
+    "stage2_saved_metrics_and_bootstrap_intervals",
+    "mse_bias_variance_identity"
+  ],
+  "numeric_tolerance": {
+    "relative": 1e-10,
+    "absolute": 1e-12
+  },
+  "source_sha256": {
+    "stage1.py": "89cdff6500552686d3971809b7bfb5129fd13e06c772922949f121bf3bb28aae",
+    "stage2.py": "5ddad95b70248f00acc4ac446fab7d4b1866ca2ba6486f453cc302a1afd5f8b1",
+    "stage3.py": "7157463671b35717900bf04207c087093cd041cfd052ab0ae823ced28234cdfa",
+    "configs/stage1.json": "66d9e4546c21e51d7f4c31499a5c86507c9ae00ada34adb2e8392e4c1d7ef05b",
+    "configs/stage2.json": "2b7d92b591c916c16217d77149932142ca746e6e9a487d159b868f6091a2845e",
+    "data/slice_manifest.json": "e36f80180cb1afa1a478da1ab47d8f55fc8c875ab7b1c5fd9c81263ccff7d70d",
+    "data/main_slice.csv": "8e0bb5139c297b4763777eef9367fb66b990858e13e83f4d7d2bc7ddf2198dbc",
+    "data/control_slice.csv": "5c76cbd36ccbdc07c427811e18ae3f0e583d665fc5b8c64239d8e775ca3811f0",
+    "results/stage1/audit_tasks.jsonl": "cb4e053dc736bf499983d4c9f7de4731b1e2b666a75c4092db577160db73d803",
+    "results/stage1/runs.csv": "8114e1d162bd65e66af576b66c92dc4774c09ad6c69685cab6d27d01378250a0",
+    "results/stage1/metrics.csv": "b92e28af083f8c85bcd9e56aba453de612318dced45e909c3aaefb326a3240be",
+    "results/stage2/runs.csv": "f50a25704ef0948926dfbc5ecc8aeb8b03a662c2d2388da68beba83e0ab088a2",
+    "results/stage2/metrics.csv": "91b3737ac349cbb5dbaa01715b8c0b6c256504221a2aa202ee7b144e0357e01d"
+  }
+}
